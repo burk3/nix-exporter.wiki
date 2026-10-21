@@ -1,6 +1,6 @@
 # Design Notes
 
-Facts about Nix and Linux the exporter relies on, found while building it (October 2026, on juicy-j with Determinate Nix 3.23.3 / Nix 2.35.3, freddie-kane, and nixpkgs' upstream Nix 2.34.9 and 2.35.3 in the test VMs). The research script that gathered most of them is [`research/probe.sh`](https://github.com/burk3/nix-exporter/blob/master/research/probe.sh).
+Facts about Nix and Linux the exporter relies on, found while building it (October 2026, on juicy-j with Determinate Nix 3.23.3 / Nix 2.35.3, freddie-kane, and nixpkgs' upstream Nix 2.34.9 and 2.35.3 in the test VMs).
 
 ## Who asked for a build
 
